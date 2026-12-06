@@ -1,0 +1,14 @@
+{
+  "project_info": {
+    "project_number": "9362041151",
+    "project_id": "fznishere-43af3",
+    "storage_bucket": "fznishere-43af3.firebasestorage.app"
+  },
+  "client": [{
+    "client_info": {"mobilesdk_app_id": "1:9362041151:android:4e56e2dadbc3c32b818b8a", "android_client_info": {"package_name": "com.fzn.childrenbank"}},
+    "oauth_client": [{"client_id": "9362041151-uqd0q7qf03na7gbj811phd4dlhq57e9f.apps.googleusercontent.com", "client_type": 3}],
+    "api_key": [{"current_key": "AIzaSyDbHko7nO6ablQsCk0uMReOb-CCpZkaQp4"}],
+    "services": {"appinvite_service": {"other_platform_oauth_client": [{"client_id": "9362041151-uqd0q7qf03na7gbj811phd4dlhq57e9f.apps.googleusercontent.com", "client_type": 3}]}}
+  }],
+  "configuration_version": "1"
+}
